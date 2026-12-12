@@ -1,0 +1,42 @@
+/* Monthly Seminar Series — uses the existing SDSG colour palette and typography. */
+.seminar-page .nav a[aria-current="page"]{color:var(--navy);box-shadow:inset 0 -2px var(--navy)}
+.seminar-breadcrumb{font-size:.82rem;color:var(--muted);padding-top:20px;display:flex;gap:9px;flex-wrap:wrap}
+.seminar-hero{padding:36px 0 42px;border-bottom:1px solid var(--line)}
+.seminar-hero h1{font-size:clamp(2.45rem,5.5vw,4rem);margin:10px 0 17px}
+.seminar-hero .lead{font-size:1.18rem;line-height:1.5;color:var(--navy);max-width:75ch}
+.seminar-hero>p:not(.eyebrow):not(.lead){color:var(--muted);max-width:85ch}
+.seminar-group-heading{margin:0 0 15px}
+#archive-group{margin-top:38px;padding-top:24px;border-top:1px solid var(--line)}
+.seminar-list{display:grid;gap:24px}
+.seminar-entry{border:1px solid var(--line);border-top:3px solid var(--navy);background:var(--paper);min-width:0;scroll-margin-top:16px}
+.entry-header{display:grid;grid-template-columns:158px minmax(0,1fr);border-bottom:1px solid var(--line);background:var(--pale)}
+.entry-date{display:grid;place-items:center;text-align:center;color:var(--navy);padding:20px 12px;border-right:1px solid var(--line)}
+.entry-date time{display:grid;gap:3px;font-weight:650;font-size:.85rem;line-height:1.4}
+.entry-day{font:400 3.5rem/1 Georgia,serif}
+.entry-date small{font-size:.8rem;font-weight:400;color:var(--muted)}
+.entry-heading{padding:20px 24px;min-width:0}
+.entry-heading h3{font:400 2rem/1.15 Georgia,serif;margin:0 0 8px}
+.entry-heading .seminar-details{margin:10px 0 0}
+.entry-status{font-size:.8rem;font-weight:650;color:var(--accent);margin:0}
+.entry-status:empty{display:none}
+.entry-content{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:30px;padding:25px;align-items:start}
+.entry-label{font-size:1rem;margin:0 0 12px;color:var(--navy)}
+.entry-talk{border-top:1px solid var(--line);padding:16px 0;font-size:.93rem;overflow-wrap:anywhere}
+.entry-talk .eyebrow{margin:0 0 5px}
+.entry-talk h4{font-size:1.13rem}
+.entry-affiliation{font-size:.85rem;color:var(--muted);margin:4px 0 11px}
+.entry-topic{font-weight:650;color:var(--navy);line-height:1.5;margin-bottom:7px}
+.entry-poster{margin:0;min-width:0}
+.entry-poster>a{display:block;border:1px solid var(--line);background:var(--pale)}
+.entry-poster img{display:block;width:100%;height:auto;object-fit:contain;max-width:100%}
+.entry-poster figcaption,.entry-gallery figcaption{font-size:.8rem;color:var(--muted);margin-top:8px;line-height:1.5}
+.entry-gallery{padding:20px 25px 25px;border-top:1px solid var(--line)}
+.gallery-empty,.seminar-empty{font-size:.92rem;color:var(--muted)}
+.seminar-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.seminar-gallery figure{margin:0;min-width:0}
+.seminar-gallery a{display:block;background:var(--pale);border:1px solid var(--line)}
+.seminar-gallery img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain}
+.seminar-connect{border-bottom:0}
+@media(max-width:750px){.entry-content{grid-template-columns:1fr;gap:18px;padding:20px}.entry-poster{width:min(100%,470px)}.seminar-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.seminar-hero{padding:25px 0 30px}.entry-header{grid-template-columns:1fr}.entry-date{border-right:0;border-bottom:1px solid var(--line);place-items:start;text-align:left;padding:12px 17px}.entry-date time{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px}.entry-day{font-size:2.2rem}.entry-heading,.entry-content,.entry-gallery{padding:17px}.entry-heading h3{font-size:1.7rem}.seminar-gallery{grid-template-columns:1fr}}
+@media print{.seminar-breadcrumb{display:none}.seminar-entry{break-inside:avoid}.entry-content{grid-template-columns:1.2fr 1fr}.entry-poster img{max-height:20cm;object-fit:contain}}
